@@ -1,0 +1,6 @@
+{
+  "name": "Billiard 3D",
+  "description": "Realistik 3D grafika, aniq fizika, ovoz effektlari, do'kon va Wi-Fi orqali 2-6 kishilik professional biliard o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
